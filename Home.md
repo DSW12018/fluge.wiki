@@ -10,7 +10,7 @@ E-commerce desenvolvido por alunos da Universidade de Brasília na disciplina de
 |Cauê Matheus|@|
 |Gustavo Braz|@|
 |Igor Gabriel|@|
-|Indiara Duarte|[inddiara](github.com/inddiara)|
+|Indiara Duarte|[inddiara](https://github.com/inddiara)|
 |Thiago Ribeiro|@|
 |Vinicius Rodrigues|[vinicinolivera](https://github.com/vinicinolivera)|
 |Weyler Almeida|@|
