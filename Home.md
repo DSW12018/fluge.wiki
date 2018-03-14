@@ -12,5 +12,5 @@ E-commerce desenvolvido por alunos da Universidade de Brasília na disciplina de
 |Igor Gabriel|@|
 |Indiara Duarte|[inddiara](github.com/inddiara)|
 |Thiago Ribeiro|@|
-|Vinicius Rodrigues|[vinicinolivera](github.com/vinicinolivera)|
+|Vinicius Rodrigues|[vinicinolivera](https://github.com/vinicinolivera)|
 |Weyler Almeida|@|
