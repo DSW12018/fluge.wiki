@@ -1,0 +1,10 @@
+|Data|Versão|Descrição|Autor|
+|:--:|:----:|:-------:|:---:|
+13/03|1.0|Reunião 01|Indiara|
+21/03|1.1|Reunião 02|Indiara|
+
+### Reunião 01
+Participantes: Breno, Gustavo, Igor, Indiara, Thiago, Vinicius.
+
+### Reunião 02
+Participantes: Breno, Gustavo, Igor, Indiara, Kairon, Vinicius, Weyler.
