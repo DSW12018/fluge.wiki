@@ -6,7 +6,7 @@ E-commerce desenvolvido por alunos da Universidade de Brasília na disciplina de
 
 |Nome|Github|
 |:--:|:----:|
-|Breno Mariz|@|
+|Breno Mariz|[Breno Mariz](https://github.com/breno-mariz)|
 |Cauê Matheus|@|
 |Gustavo Braz|@|
 |Igor Gabriel|@|
