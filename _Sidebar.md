@@ -24,7 +24,8 @@
 * **[[Plano de Gerenciamento de Riscos]]** 
 * **[[Monitoramento e Controle dos Riscos]]**  
 * **[[Plano de Gerenciamento de Escopo]]**  
-* **[[Monitoramento e Controle do Escopo]]** 
+* **[[Monitoramento e Controle do Escopo]]**
+* **[[Guia de Políticas e Contribuição]]** 
 -----
 **Design** :paintbrush: 
 
