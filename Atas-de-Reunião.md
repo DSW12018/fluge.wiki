@@ -5,11 +5,8 @@
 28/03|1.2|Reunião 03|Indiara|
 
 
-### [Reunião 01](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-01)
-Participantes: Breno, Gustavo, Igor, Indiara, Thiago, Vinicius.
+### [Reunião 01 - 13/03](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-01)
 
-### [Reunião 02](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-02)
-Participantes: Breno, Gustavo, Igor, Indiara, Kairon, Vinicius, Weyler.
+### [Reunião 02 - 21/03](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-02)
 
-### [Reunião 03](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-03)
-Participantes: Gustavo, Igor, Indiara, Kairon.
+### [Reunião 03 - 28/03](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-03)
