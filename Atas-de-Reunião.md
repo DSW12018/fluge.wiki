@@ -8,7 +8,7 @@
 ### [Reunião 01](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-01)
 Participantes: Breno, Gustavo, Igor, Indiara, Thiago, Vinicius.
 
-### Reunião 02
+### [Reunião 02](https://github.com/DSW12018/fluge/wiki/Reuni%C3%A3o-02)
 Participantes: Breno, Gustavo, Igor, Indiara, Kairon, Vinicius, Weyler.
 
 ### Reunião 03
