@@ -1,6 +1,6 @@
 # Sobre
 
-Documentação da plataforma de busca e venda de passagens aéreas, desenvolvida por alunos da Universidade de Brasília durante o curso de Arquitetura e Desenho de Software.
+Documentação da plataforma Flüge, cuja finalidade é buscar e comprar passagens aéreas, desenvolvida por alunos da Universidade de Brasília durante o curso de Arquitetura e Desenho de Software.
 
 ## Membros
 
