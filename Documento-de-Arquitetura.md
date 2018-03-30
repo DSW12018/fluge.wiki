@@ -1,3 +1,9 @@
+## Histórico de Revisões
+
+| Data       | Versão | Descrição                                                                                                                                                                                                            | Autor                                                   |
+|------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| 30/03/2018  | 0.1    | Abertura                                                                                                                                                                       | Kairon Velozo                                                |
+
 ## 1. Introdução
 ### 1.1. Objetivos
 Este documento fornece uma visão geral da arquitetura abrangente do Flüge. Apresenta várias visualizações de arquitetura diferente para descrever os diferentes aspectos do sistema. Destina-se a transmitir aos interessados as decisões arquiteturais significativas que foram tomadas.
@@ -23,12 +29,12 @@ Descreve as etapas que compõem o processo para o deploy do software no ambiente
 **Artefatos:** Diagrama de Deployment.
 
 ### 2.4. Visão de Dados
-Descreve os elementos persistentes significativos do ponto de vista da arquitetura.
+Descreve os elementos persistentes significativos do ponto de vista da arquitetura.  
 **Artefatos:** Diagrama de Classes, ERD.
 
 ## 3. Metas e Restrições Arquiteturais
 
-### (?). Qualidade
+## (?). Qualidade
 Pela natureza do produto, foram definidos os seguintes requisitos de qualidade do Flüge:
 * Escalabilidade
 * Disponibilidade
