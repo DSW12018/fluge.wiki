@@ -11,20 +11,22 @@ Descrição da arquitetura do website de busca e compra de passagens aéreas onl
 
 ## 2. Representação Arquitetural
 ### 2.1. Visão de Implementação
-Descreve o mapeamento do software e mostra os aspectos distribuídos do sistema.
-*Artefatos:* Código, Plano de Gerenciamento de Software.
+Descreve o mapeamento do software e mostra os aspectos distribuídos do sistema.  
+**Artefatos:** Código, Plano de Gerenciamento de Software.
 
 ### 2.2. Visão de Integração
-Descreve a integração do software com serviços externos.
-*Artefatos:* Código, Plano de Gerenciamento de Software.
+Descreve a integração do software com serviços externos.  
+**Artefatos:** Código, Plano de Gerenciamento de Software.
 
 ### 2.3. Visão de Deployment
-Descreve as etapas que compõem o processo para o deploy do software no ambiente de produção.
+Descreve as etapas que compõem o processo para o deploy do software no ambiente de produção.  
+**Artefatos:** Diagrama de Deployment.
 
 ### 2.4. Visão de Dados
 Descreve os elementos persistentes significativos do ponto de vista da arquitetura.
+**Artefatos:** Diagrama de Classes, ERD.
 
-## 3. Objetivos Arquiteturais e Restrições
+## 3. Metas e Restrições Arquiteturais
 
 ### (?). Qualidade
 Pela natureza do produto, foram definidos os seguintes requisitos de qualidade do Flüge:
