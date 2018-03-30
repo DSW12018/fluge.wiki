@@ -10,6 +10,19 @@ Descrição da arquitetura do website de busca e compra de passagens aéreas onl
 ### 1.5. Visão Geral
 
 ## 2. Representação Arquitetural
+### 2.1. Visão de Implementação
+Descreve o mapeamento do software e mostra os aspectos distribuídos do sistema.
+*Artefatos:* Código, Plano de Gerenciamento de Software.
+
+### 2.2. Visão de Integração
+Descreve a integração do software com serviços externos.
+*Artefatos:* Código, Plano de Gerenciamento de Software.
+
+### 2.3. Visão de Deployment
+Descreve as etapas que compõem o processo para o deploy do software no ambiente de produção.
+
+### 2.4. Visão de Dados
+Descreve os elementos persistentes significativos do ponto de vista da arquitetura.
 
 ## 3. Objetivos Arquiteturais e Restrições
 
