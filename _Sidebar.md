@@ -17,8 +17,8 @@
 * **[[Roadmap]]**
 ----
 **Gerenciamento de Projeto** :boom: 
-
-* **[[Acompanhamento do Projeto]]** 
+* **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
+<!--- * **[[Acompanhamento do Projeto]]** -->
 * **[[Atas de Reunião]]** 
 * **[[Rastreabilidade do Diagrama de Classes]]** 
 * **[[Plano de Gerenciamento de Riscos]]** 
@@ -31,7 +31,7 @@
 
 * **[[Protótipo]]**   
 * **[[Rich Picture]]** 
-* **[[IStar]]**
+* **[[NFR]]**
 -----  
 **Código** :woman_technologist:
 
