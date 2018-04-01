@@ -2,7 +2,8 @@
 
 | Data      | Versão | Descrição     | Autor   |
 |:---------:|:------:|:-------------:|:-------:|
-|30/03/2018 |  1.0   | | Igor Gabriel|
+|30/03/2018 |  1.0   | Introdução e Gerenciamento de Requisitos | Igor Gabriel|
+|01/04/2018 |  2.0   | Rastreabilidade e Elicitação de Requisitos | Igor Gabriel|
 
 ## 1. Introdução
 <p align="justify">Com base no PMBOK 5ª edição, a engenharia de requisitos é definida como sendo a fase onde procura-se entender as necessidades dos stakeholders através de determinadas técnicas de elicitação [1]. Além disso, documenta-se todas as informações obtidas com a engenharia de requisitos com o intuito de alinhar todos os envolvidos com o projeto e eliminar possíveis ambiguidades que possam surgir, ou seja, esses documentos serão o guia durante todo o desenvolvimento do projeto/sistema. Para que o projeto obtenha sucesso é necessário gerenciar os requisitos para que todos possam ser atendidos e as partes interessadas ao final do projeto tenham alcançado o que se esperava.</p>
@@ -31,4 +32,42 @@
 | **Nome da História** | **Eu, como...** | **desejo...** | **para...** |
 | --- | --- | --- | --- |
 | USxx[Atividade] | [Papel] | [Atividade] | [Valor de Negócio] |
-<p align="justify"></p>
+
+## 3. Rastreabilidade
+<p align="justify">Um aspecto importante do gerenciamento de requisitos é assegurar a rastreabilidade destes. A rastreabilidade pode ser definida com sendo a técnica usada para prover relacionamento entre requisitos, arquitetura e implementação final do sistema [3]. Deste modo, é possível acompanhar e descrever a vida de um requisito, em ambas as direções; pré-rastreabilidade documenta o contexto a partir do qual emergem os requisitos; pós-rastreabilidade vincula os requisitos ao desenho do sistema e sua implementação.</p>
+
+[Imagem Da Rastreabilidade]
+
+## 4. Elicitação de Requisitos
+<p align="justify">Após um estudo inicial de viabilidade, o próximo estágio do processo de engenharia de requisitos é a elicitação requisitos. Nessa atividade, os engenheiros de software trabalham com clientes e usuários finais do sistema para obter informações sobre o domínio da aplicação, os serviços que o sistema deve oferecer, o desempenho do sistema, restrições de hardware e assim por diante [5].</p>
+
+<p align="justify">A elicitação de requisitos e análise de requisitos podem ser vistas como um processo iterativo, com feedback contínuo de cada atividade para outras atividades. O ciclo do processo começa com a descoberta de requisitos e termina com sua documentação [5].</p>
+
+<p align="justify">Deste modo, as técnicas de elicitação escolhidas para obter os requisitos serão o <i>Rich Picture, Brainstorm</i> e Questionário.</p>
+
+### 4.1 _Rich Picture_
+<p align="justify">O <i>Rich Picture</i> é uma maneira de explorar, reconhecer e definir uma situação e expressá-la por meio de diagramas para criar um modelo mental preliminar. o <i>Rich Picture</i> ajuda a abrir a discussão e chegar a uma compreensão ampla e compartilhada de uma situação.</p>
+
+O resultado do Rich picture desenvolvido pela equipe pode ser encontrado [aqui].
+
+### 4.2 _Brainstorm_
+<p align="justify">O <i>Brainstorm</i> é uma técnica onde um grupo se reúne e utilize a diversidade de pensamentos e experiências para gerar soluções inovadoras, sugerindo qualquer pensamento ou ideia que vier à mente a respeito do tema tratado. Com isso, espera-se reunir o maior número possível de ideias, visões, propostas e possibilidades que levem a um denominador comum e eficaz para solucionar problemas e entraves que impedem um projeto de seguir adiante.</p>
+
+O resultado do <i>Brainstorm</i> desenvolvido pela equipe pode ser encontrado [aqui].
+
+### 4.3 Questionário
+<p align="justify">Para atender a tarefa de levantamento de requisitos foi realizado um questionário através da ferramenta Typeform que tinha como principal intuito validar alguns requisitos que foram levantados pela equipe e poder elicitar o máximo de informação dos participantes do questionário, possibilitando traçar um perfil para o futuro público alvo.</p>
+
+O análise do questionário pode ser encontrado [aqui].
+
+## 5. Referências
+
+>[1] PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+
+>[2] http://www.dbd.puc-rio.br/depto_informatica/05_20_sayao.pdf
+
+>[3] Edwards, M. & Howell, S., “A Methodology for System Requirements Specification and Traceability for Large Real-Time Complex Systems”, technical report, U.S. Naval Surface Warfare Center-Dahlgren Division, Dahlgren, Va., 1991.
+
+>[4] Davis, A. M., “Software Requirements: Objects, Functions and States”. Englewood Cliffs, New Jersey: Prentice Hall, 1993
+
+>[5] SOMMERVILLE, I., Engenharia de Software, 9ª Edição. São Paulo: Pearson Prentice Hall, 2011.
