@@ -10,11 +10,11 @@
 ----
 **Engenharia de Requisitos** :white_check_mark: 
 
-* **[[Elicitação de Requisitos]]** 
-* **[[Epics]]**  
-* **[[Features]]** 
-* **[[Requisitos não Funcionais]]**  
-* **[[Roadmap]]**
+* **[[Engenharia de Requisitos]]** 
+  * **[[Epics]]**  
+  * **[[Features]]** 
+  * **[[Requisitos não Funcionais]]**  
+  * **[[Roadmap]]**
 ----
 **Gerenciamento de Projeto** :boom: 
 * **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
