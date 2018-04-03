@@ -53,7 +53,7 @@ O resultado do Rich picture desenvolvido pela equipe pode ser encontrado [aqui].
 ### 4.2 _Brainstorm_
 <p align="justify">O <i>Brainstorm</i> é uma técnica onde um grupo se reúne e utilize a diversidade de pensamentos e experiências para gerar soluções inovadoras, sugerindo qualquer pensamento ou ideia que vier à mente a respeito do tema tratado. Com isso, espera-se reunir o maior número possível de ideias, visões, propostas e possibilidades que levem a um denominador comum e eficaz para solucionar problemas e entraves que impedem um projeto de seguir adiante.</p>
 
-O resultado do <i>Brainstorm</i> desenvolvido pela equipe pode ser encontrado [aqui].
+O resultado do <i>Brainstorm</i> desenvolvido pela equipe pode ser encontrado no endereço: [https://docs.google.com/document/d/1CDOXN2m1HQeYC1K7hLIGeiSxwPQ-PyfWZigSP_q0S8Q/edit?usp=sharing](https://docs.google.com/document/d/1CDOXN2m1HQeYC1K7hLIGeiSxwPQ-PyfWZigSP_q0S8Q/edit?usp=sharing).
 
 ### 4.3 Questionário
 <p align="justify">Para atender a tarefa de levantamento de requisitos foi realizado um questionário através da ferramenta Typeform que tinha como principal intuito validar alguns requisitos que foram levantados pela equipe e poder elicitar o máximo de informação dos participantes do questionário, possibilitando traçar um perfil para o futuro público alvo.</p>
