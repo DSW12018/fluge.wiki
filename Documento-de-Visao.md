@@ -33,7 +33,7 @@
 
   ### **1.2. Escopo**
 
-<p align = "justify">Podemos encontrar atualmente diversas linhas aéreas que forneçem serviços de viagens. Diante de tamanha variedade em ofertas nas quais o usuário muitas vezes deseja economizar ou encontrar ofertas diferentes nas quais o satisfaça, o Fluge busca possibilitar a exibição das melhores ofertas para o usuário, concedendo-o praticidade, agilidade e a guia-lo a sua melhor escolha. <p>
+<p align = "justify">Podemos encontrar atualmente diversas linhas aéreas que oferecem serviços de viagens. Diante de tamanha variedade em ofertas nas quais o usuário muitas vezes deseja economizar ou encontrar ofertas diferentes nas quais o satisfaça, o Fluge busca possibilitar a exibição das melhores ofertas para o usuário, concedendo-o praticidade, agilidade e a guiá-lo a sua melhor escolha. <p>
 
   ### **1.3. Visão Geral do Documento**
 
@@ -49,23 +49,26 @@ Momondo em &lt;https://www.momondo.com.br&gt;. Acesso em: 03/04/2018
 
   ### **2.1. Oportunidade de Negócios**
 
+<p align = "justify">A busca por viagens e em especial a busca pela melhor oferta que atenda satisfatoriamente às exigências do consumidor é demasiadamente grande, seja ela de qualidade, preço, serviço, horário ou praticidade.  No desejo do consumidor ser satisfeito ele muitas vezes é submetido a buscar ofertas de uma maneira desenfreada, de tal forma que tem de visitar diversos sites de linhas aéreas a fim de encontrar a oferta que mais se enquadre a sua necessidade. Diante desse cenário, o Fluge visa ser um auxiliador para conectar o consumidor para a sua oferta desejada , possibilitando encontrá-la com mais agilidade
+ <p>
+
   ### **2.2. Descrição do problema**
 
-| **O problema seria** | |
+| **O problema seria** | Encontrar passagens aéreas que satisfaça o usuário diante de uma grande variedade de ofertas|
 | --- | --- |
-| **que afeta** |  |
-| **cujo impacto é** |  |
-| **e uma boa solução seria** |  |
+| **que afeta** | as pessoas que procuram por passagens aéreas e as linhas aéreas|
+| **cujo impacto é** | perda de tempo ou a passagem mais adequada para o usuário não ter sido encontrada e   consequentemente algumas passagens não serem vendidas |
+| **e uma boa solução seria** | uma plataforma que permita e auxilia a busca da oferta da passagem aérea que mais se enquadre em sua necessidade ou desejo no momento|
 
   ### **2.3. Sentença de Posição do Produto**
 
-| **Para** |  |
+| **Para** | as pessoas que procuram por passagens aéreas|
 | --- | --- |
-| **que** |  |
-| **o Fluge** |  |
-| **que** |  |
-| **diferente de** |  |
-| **nosso produto** |  |
+| **que** | estão interessadas em encontrar a passagem mais adequada para sua necessidade|
+| **o Fluge** | é uma plataforma Web |
+| **que** | disponibiliza ofertas de passagens aéreas |
+| **diferente de** | plataformas web de empresas de linhas aéreas que monopolizam suas ofertas|
+| **nosso produto** | oferece uma maneira de expor ao usuário as melhores ofertas possíveis diante de uma variedade de ofertas de diferentes linhas aéreas |
 
 # **3. Descrição do Usuário**
 
