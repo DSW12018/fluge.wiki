@@ -24,10 +24,22 @@ Descrição da arquitetura do website de busca e compra de passagens aéreas onl
 
 ## 2. Representação Arquitetural
 ### 2.1. Implementação
-#### 2.1.1 Back-end (API)
-A API será desenvolvida utilizando a arquitetura MVC (_Model-View-Controller_), implementado através do _framework_ Ruby on Rails.
+#### 2.1.1. Back-end (API)
+A API será desenvolvida utilizando a arquitetura MVC (_Model-View-Controller_), implementado através do _framework_ Ruby on Rails. Os benefícios da arquitetura incluem:
 
-#### 2.1.2 Front-end (UI)
+* Separação de conceitos
+* Facilidade em atender o conceito de DRY (Don't repeat yourself)
+* Esclarecimento de onde diferentes tipos de código devem estar para facilitar a manutenção
+
+![Diagrama MVC](images/mvc.png)
+
+**Models** - Uma _model_ representa as informações (dados) da aplicação e as diretrizes para manipulação dessas informações. No Ruby on Rails, as _models_ são utilizadas principalmente para gerenciar as regras de interação com as tabelas do banco de dados. Geralmente, recomenda-se colocar as regras de negócio do software nas _models_.
+
+**Views** - As _views_ representam a interface de usuário da aplicação. No Fluge, essa camada não será implementada utilizando o Ruby on Rails.
+
+**Controllers** - As _controllers_ promovem a ligação entre as _models_ e as _views_. No Rails, as _controllers_ são responsáveis pelo processamento das requisições do _browser_, solicitando às _models_, quando necessário, dados armazenados no banco de dados. No Fluge, as _controllers_ terão a função de receber as requisições da interface de usuário.
+
+#### 2.1.2. Front-end (UI)
 A interface de usuário está desenvolvida utilizando a arquitetura Flux, implementada através da biblioteca React, desenvolvida pela equipe do Facebook.
 
 ![Diagrama GraphQL](images/flux-diagram.png)  
@@ -59,14 +71,13 @@ Pode-se descrever, em alto nível, as seguintes etapas para a implantação do s
 5. Mesclagem do código na branch master;
 6. Deploy do software para o ambiente de produção.
 
-A relação de ferramentas e serviços utilizados está disponível no [[Plano de Gerenciamento de Software]].
+A relação de ferramentas e serviços utilizados está disponível no [[Plano de Gerenciamento de Configuração de Software]].
 
-#### 2.3.1 Back-end (API)
+#### 2.3.1. Back-end (API)
 O processo de implantação para a API contém múltiplas etapas para assegurar que o código que chegue aos ambientes de produção foi verificado e validado com o uso de ferramentas automáticas e a prática de _code review_.  
 
-#### 2.3.2 Front-end (UI)
+#### 2.3.2. Front-end (UI)
 As implantações na interface de usuário seguirão o mesmo princípio, mudando apenas, se necessário, as ferramentas automáticas. Além disso, é importante que a interface de usuário seja validada através de testes com pessoas.
-
 
 ### 2.4. Banco de Dados
 Para a persistência de dados do Fluge, será utilizado o sistema gerenciador de banco de dados PostgreSQL.
