@@ -12,6 +12,12 @@ Este documento fornece uma visão geral da arquitetura abrangente do Flüge. Apr
 Descrição da arquitetura do website de busca e compra de passagens aéreas online Flüge.
 
 ### 1.3. Abreviações, Acrônimos e Definições
+| Acrônimo | Definição                         |
+|----------|-----------------------------------|
+| API      | Application programming interface |
+| UI       | User Interface                    |
+| NFR      | Non-Functional Requirements Framework       |
+| UI       | User Interface                    |
 ### 1.4. Referências
 ### 1.5. Visão Geral
 
