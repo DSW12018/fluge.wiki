@@ -16,21 +16,31 @@ Descrição da arquitetura do website de busca e compra de passagens aéreas onl
 ### 1.5. Visão Geral
 
 ## 2. Representação Arquitetural
-### 2.1. Visão de Implementação
-Descreve o mapeamento do software e mostra os aspectos distribuídos do sistema.  
-**Artefatos:** Código, Plano de Gerenciamento de Software.
+### 2.1. Implementação
+#### 2.1.1 Back-end (API)
+A API será desenvolvida utilizando a arquitetura MVC (_Model-View-Controller_), implementado através do _framework_ Ruby on Rails.
 
-### 2.2. Visão de Integração
-Descreve a integração do software com serviços externos.  
-**Artefatos:** Código, Plano de Gerenciamento de Software.
+#### 2.1.2 Front-end (UI)
+A interface de usuário está desenvolvida utilizando a arquitetura Flux, implementada através da biblioteca React, desenvolvida pela equipe do Facebook.
 
-### 2.3. Visão de Deployment
-Descreve as etapas que compõem o processo para o deploy do software no ambiente de produção.  
-**Artefatos:** Diagrama de Deployment.
+O Flux é uma arquitetura relativamente nova que introduz o conceito de fluxo de dados unidirecional.
 
-### 2.4. Visão de Dados
-Descreve os elementos persistentes significativos do ponto de vista da arquitetura.  
-**Artefatos:** Diagrama de Classes, ERD.
+Os artefatos utilizados para o desenvolvimento do front-end serão os diagramas NFR, protótipo e histórias de usuário.
+
+### 2.2. Integração
+A integração do back-end com o front-end será feita através de uma API GraphQL.
+
+A utilização do GraphQL trás uma série de benefícios para o desenvolvimento do Fluge.
+- Endpoint único responsável por processar as requisições de busca e mutação.
+- Menor número de requisições a API, devido a possibilidade de especificação de necessidade de múltiplos recursos numa só requisição (_underfetching_).
+- Busca específica de informações, evitando o retorno de dados desnecessários (_overfetching_).
+
+### 2.3. Deployment
+#### 2.3.1 Back-end (API)
+
+#### 2.3.2 Front-end (UI)
+### 2.4. Banco de Dados
+
 
 ## 3. Metas e Restrições Arquiteturais
 ### 3.1. Metas
