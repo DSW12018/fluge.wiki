@@ -11,16 +11,16 @@ O diagrama ainda não apresenta nenhum método pois ainda não levantou-se a nec
 
 ## Diagramas de Classe
 ### Versão 1.1
-![Diagrama de Classes Versão 1.1](images/class-diagram-v-1.1.png)  
-[ampliar](images/class-diagram-v.1.0.png)  
+![Diagrama de Classes Versão 1.1](images/class-diagram-v1.1.png)  
+[ampliar](images/class-diagram-v1.1.png)  
 
 * **Autor(a)** - Kairon Velozo
 * **Data** - 04/04/2018
 * **Observações** - Corrigidos relacionamentos de diversas classes.
 
 ### Versão 1.0
-![Diagrama de Classes Versão 1.0](images/class-diagram-v-1.0.jpg)  
-[ampliar](images/class-diagram-v.1.0.jpg)  
+![Diagrama de Classes Versão 1.0](images/class-diagram-v1.0.jpg)  
+[ampliar](images/class-diagram-v1.0.jpg)  
 
 * **Autor(a)** - Kairon Velozo
 * **Data** - 31/03/2018
