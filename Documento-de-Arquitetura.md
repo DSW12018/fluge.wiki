@@ -17,7 +17,8 @@ Descrição da arquitetura do website de busca e compra de passagens aéreas onl
 | API      | Application programming interface |
 | UI       | User Interface                    |
 | NFR      | Non-Functional Requirements Framework       |
-| UI       | User Interface                    |
+| MVC       | Model-view-controller                    |
+| UUID       | Identificador Único Universal                    |
 ### 1.4. Referências
 ### 1.5. Visão Geral
 
@@ -29,6 +30,9 @@ A API será desenvolvida utilizando a arquitetura MVC (_Model-View-Controller_),
 #### 2.1.2 Front-end (UI)
 A interface de usuário está desenvolvida utilizando a arquitetura Flux, implementada através da biblioteca React, desenvolvida pela equipe do Facebook.
 
+![Diagrama GraphQL](/images/flux-diagram.png)  
+Diagrama Flux
+
 O Flux é uma arquitetura relativamente nova que introduz o conceito de fluxo de dados unidirecional.
 
 Os artefatos utilizados para o desenvolvimento do front-end serão os diagramas NFR, protótipo e histórias de usuário.
@@ -36,17 +40,38 @@ Os artefatos utilizados para o desenvolvimento do front-end serão os diagramas 
 ### 2.2. Integração
 A integração do back-end com o front-end será feita através de uma API GraphQL.
 
+![Diagrama GraphQL](/images/graphql.png)
+Diagrama GraphQL - [Créditos](https://www.sitepoint.com/rest-2-0-graphql/)
+
 A utilização do GraphQL trás uma série de benefícios para o desenvolvimento do Fluge.
 - Endpoint único responsável por processar as requisições de busca e mutação.
-- Menor número de requisições a API, devido a possibilidade de especificação de necessidade de múltiplos recursos numa só requisição (_underfetching_).
-- Busca específica de informações, evitando o retorno de dados desnecessários (_overfetching_).
+- Menor número de requisições a API, devido a possibilidade de especificação de necessidade de múltiplos recursos numa só requisição (_under-fetching_).
+- Busca específica de informações, evitando o retorno de dados desnecessários (_over-fetching_).
 
 ### 2.3. Deployment
+
+Pode-se descrever, em alto nível, as seguintes etapas para a implantação do software nos ambientes de produção:
+
+1. Pull request da funcionalidade para a branch de desenvolvimento;
+2. Análise estática do código e build do software através de um sistema de integração contínua;
+3. Mesclagem do código na branch de desenvolvimento;
+4. Deploy do software para o ambiente de homologação (staging);
+5. Mesclagem do código na branch master;
+6. Deploy do software para o ambiente de produção.
+
+A relação de ferramentas e serviços utilizados está disponível no [[Plano de Gerenciamento de Software]].
+
 #### 2.3.1 Back-end (API)
+O processo de implantação para a API contém múltiplas etapas para assegurar que o código que chegue aos ambientes de produção foi verificado e validado com o uso de ferramentas automáticas e a prática de _code review_.  
 
 #### 2.3.2 Front-end (UI)
-### 2.4. Banco de Dados
+As implantações na interface de usuário seguirão o mesmo princípio, mudando apenas, se necessário, as ferramentas automáticas. Além disso, é importante que a interface de usuário seja validada através de testes com pessoas.
 
+
+### 2.4. Banco de Dados
+Para a persistência de dados do Fluge, será utilizado o sistema gerenciador de banco de dados PostgreSQL.
+
+O PostgreSQL possui excelente integração com o _framework_ Ruby on Rails. Isso permite a utilização de UUID para colunas id do tipo _foreign key_, além oferecer uma gama de tipos de dados, auxiliando no desenvolvimento de um bom projeto de banco de dados.
 
 ## 3. Metas e Restrições Arquiteturais
 ### 3.1. Metas
@@ -67,10 +92,3 @@ A escolha arquitetural também levou a identificação de algumas restrições:
 **Padrões de Projeto** - Apesar de o software adotar padrões de projeto bem conhecidos no mercado, pode encontrar-se dificuldade para adoção de padrões de projetos requeridos para a avaliação do projeto.
 
 ## (?). Qualidade
-Pela natureza do produto, foram definidos os seguintes requisitos de qualidade do Flüge:
-* Escalabilidade
-* Disponibilidade
-* Usabilidade
-* Segurança
-
-Os meios e decisões realizadas para atender de maneira satisfatória tais requisitos estão descridos no documento NFR.
