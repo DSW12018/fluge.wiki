@@ -16,6 +16,7 @@
   * **[[Features]]** 
   * **[[Backlog]]**
   * **[[Protótipo]]**   
+  * **[[Brainstorm]]** 
   * **[[Rich Picture]]** 
   * **[[NFR]]**
 ----
