@@ -23,7 +23,7 @@
 * **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
 <!--- * **[[Acompanhamento do Projeto]]** -->
 * **[[Atas de Reunião]]** 
-* **[[Rastreabilidade do Diagrama de Classes]]** 
+* **[[Plano de Gerenciamento de Configuração de Software]]** 
 * **[[Plano de Gerenciamento de Riscos]]** 
 * **[[Plano de Gerenciamento de Custo]]**
 * **[[Monitoramento e Controle dos Riscos]]**  
