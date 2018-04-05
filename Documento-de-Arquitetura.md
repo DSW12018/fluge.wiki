@@ -30,7 +30,7 @@ A API será desenvolvida utilizando a arquitetura MVC (_Model-View-Controller_),
 #### 2.1.2 Front-end (UI)
 A interface de usuário está desenvolvida utilizando a arquitetura Flux, implementada através da biblioteca React, desenvolvida pela equipe do Facebook.
 
-![Diagrama GraphQL](/images/flux-diagram.png)  
+![Diagrama GraphQL](images/flux-diagram.png)  
 Diagrama Flux
 
 O Flux é uma arquitetura relativamente nova que introduz o conceito de fluxo de dados unidirecional.
@@ -40,7 +40,7 @@ Os artefatos utilizados para o desenvolvimento do front-end serão os diagramas 
 ### 2.2. Integração
 A integração do back-end com o front-end será feita através de uma API GraphQL.
 
-![Diagrama GraphQL](/images/graphql.png)
+![Diagrama GraphQL](images/graphql.png)
 Diagrama GraphQL - [Créditos](https://www.sitepoint.com/rest-2-0-graphql/)
 
 A utilização do GraphQL trás uma série de benefícios para o desenvolvimento do Fluge.
