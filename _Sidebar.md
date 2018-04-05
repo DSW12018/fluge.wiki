@@ -14,8 +14,10 @@
 * **[[Engenharia de Requisitos]]** 
   * **[[Epics]]**  
   * **[[Features]]** 
-  * **[[Requisitos não Funcionais]]**  
   * **[[Backlog]]**
+  * **[[Protótipo]]**   
+  * **[[Rich Picture]]** 
+  * **[[NFR]]**
 ----
 **Gerenciamento de Projeto** :boom: 
 * **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
@@ -28,12 +30,6 @@
 * **[[Plano de Gerenciamento de Escopo]]**  
 * **[[Monitoramento e Controle do Escopo]]**
 * **[[Guia de Políticas e Contribuição]]** 
------
-**Design** :paintbrush: 
-
-* **[[Protótipo]]**   
-* **[[Rich Picture]]** 
-* **[[NFR]]**
 -----  
 **Código** :woman_technologist:
 
