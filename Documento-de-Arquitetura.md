@@ -45,9 +45,12 @@ A interface de usuário está desenvolvida utilizando a arquitetura Flux, implem
 ![Diagrama GraphQL](images/flux-diagram.png)  
 Diagrama Flux
 
-O Flux é uma arquitetura relativamente nova que introduz o conceito de fluxo de dados unidirecional.
+O Flux é uma arquitetura relativamente nova que introduz o conceito de fluxo de dados unidirecional. Nessa arquitetura, encontra-se geralmente os seguintes componentes:
 
-Os artefatos utilizados para o desenvolvimento do front-end serão os diagramas NFR, protótipo e histórias de usuário.
+**Actions** - São _helpers_ que passam dados para o _dispatcher_.  
+**Dispatcher** - Recebem as _actions_ e transmitem os _payloads_ para os _callbacks_.  
+**Stores** - São contêineres que guardam o estado da aplicação.  
+**Componentes**  - São componentes React que pegam o estado da aplicação a partir das _stores_.  
 
 ### 2.2. Integração
 A integração do back-end com o front-end será feita através de uma API GraphQL.
