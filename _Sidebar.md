@@ -19,6 +19,7 @@
   * **[[Brainstorm]]** 
   * **[[Rich Picture]]** 
   * **[[NFR]]**
+  * **[[5W2H]]**
 ----
 **Gerenciamento de Projeto** :boom: 
 * **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
