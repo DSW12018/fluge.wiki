@@ -6,7 +6,8 @@
 
 * **[[Documento de Visão]]** 
 * **[[Documento de Arquitetura]]**  
-* **[[Metodologias e Processo]]**  
+* **[[Metodologias e Processo]]**
+* **[[Abordagem Metodologica]]**  
 ----
 **Engenharia de Requisitos** :white_check_mark: 
 
