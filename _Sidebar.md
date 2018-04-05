@@ -34,7 +34,7 @@
 -----  
 **Código** :woman_technologist:
 
-* **[[Guia de estilo - Código]]**  
+* **[[Guia de Estilo]]**  
 * **[[Análise Estática - Código]]**  
 
 -----
