@@ -98,7 +98,8 @@ A descrição das funcionalidades do Fluge são apresentadas na forma de histór
 A implementação das funcionalidades ocorrerá de forma iterativa ao longo do projeto, obedecendo os termos descritos no desenho do processo.  
 
 Os artefatos para esta visão são:  
-* Histórias de Usuário
+* [Histórias de Usuário](https://github.com/DSW12018/fluge/issues)
+* [[NFR]]
 
 #### 4.2 Integrações
 Os artefatos de integração descrevem a decomposição do sistema, bem como as formas de comunicação entre os módulos.  
@@ -108,4 +109,9 @@ Os documentos que são disponibilizados para essa visão são:
 * [[Diagrama de Classes]]
 * [[Diagrama de Sequência]]
 
-## (?). Qualidade
+## 5. Qualidade
+Na API, os padrões adotados no projeto seguirão convenções do framework Ruby on Rails, que são amplamente utilizados por projetos de diversos tamanhos.
+
+Na interface de usuário, a utilização do React, permitirá que o desenvolvimento seja realizado de forma eficiente e componentizado, com facilidade de integração com outras bibliotecas e serviços.
+
+Os desenvolvedores do projeto também farão uso das folhas de estilo das linguagens de programação adotadas e contarão com ferramentas de análise estática, para assegurar que o desenvolvimento está de acordo com os requisitos de boas práticas de desenvolvimento de software.
