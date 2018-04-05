@@ -91,4 +91,21 @@ A escolha arquitetural também levou a identificação de algumas restrições:
 
 **Padrões de Projeto** - Apesar de o software adotar padrões de projeto bem conhecidos no mercado, pode encontrar-se dificuldade para adoção de padrões de projetos requeridos para a avaliação do projeto.
 
+## 4. Artefatos Arquiteturais
+#### 4.1 Funcionalidades
+A descrição das funcionalidades do Fluge são apresentadas na forma de histórias de usuário, no repositório do projeto. Elas possuirão critérios de aceitação que descrevem de forma técnica como deverá ser desenvolvida a funcionalidade, para que, dessa forma, seja cumprido os planos de gerenciamento e qualidade do projeto.
+
+A implementação das funcionalidades ocorrerá de forma iterativa ao longo do projeto, obedecendo os termos descritos no desenho do processo.  
+
+Os artefatos para esta visão são:  
+* Histórias de Usuário
+
+#### 4.2 Integrações
+Os artefatos de integração descrevem a decomposição do sistema, bem como as formas de comunicação entre os módulos.  
+
+Os documentos que são disponibilizados para essa visão são:  
+* [Rich Picture](https://github.com/DSW12018/fluge/issues)
+* [[Diagrama de Classes]]
+* [[Diagrama de Sequência]]
+
 ## (?). Qualidade
