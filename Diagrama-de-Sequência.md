@@ -9,7 +9,7 @@ Foi adotado o padrão da UML para ser desenvolvido todos os diagramas de sequên
 
 ## Diagramas de Sequência
 ### Versão 1.0
-![Diagrama de Classes Versão 1.1](https://i.imgur.com/8coDuSO.jpg)  
+![Diagrama de Sequência 1.0](https://i.imgur.com/8coDuSO.jpg)  
 [ampliar](https://i.imgur.com/8coDuSO.jpg)  
 
 * **Autor(a)** - Vinicius Rodrigues
