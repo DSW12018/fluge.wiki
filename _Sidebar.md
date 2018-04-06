@@ -16,6 +16,7 @@
   * **[[5W2H]]**
   * **[Backlog](https://github.com/DSW12018/fluge/issues)**
   * **[[Brainstorm]]** 
+  * **[[Análise Questionário]]**
   * **[[NFR]]**
   * **[[Protótipo]]**   
   * **[[Rich Picture]]** 
