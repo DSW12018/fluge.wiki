@@ -27,10 +27,10 @@
 * **[[Atas de Reunião]]** 
 * **[[Plano de Gerenciamento de Configuração de Software]]** 
 * **[[Plano de Gerenciamento de Riscos]]** 
-* **[[Monitoramento e Controle dos Riscos]]**  
+<!-- * **[[Monitoramento e Controle dos Riscos]]** -->
 * **[[Plano de Gerenciamento de Custo]]**
-* **[[Plano de Gerenciamento de Escopo]]**  
-* **[[Monitoramento e Controle do Escopo]]**
+<!-- * **[[Plano de Gerenciamento de Escopo]]** -->
+<!-- * **[[Monitoramento e Controle do Escopo]]** -->
 * **[[Guia de Políticas e Contribuição]]** 
 -----  
 **Código** :woman_technologist:
