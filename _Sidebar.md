@@ -3,34 +3,38 @@
 * **[[Home]]** :house:  
 ----
 **Documentação** :page_facing_up: 
-
+  
+* **[[Diagrama de Classes]]**
+* **[[Diagrama de Sequência]]**
+* **[[Documento de Arquitetura]]** 
 * **[[Documento de Visão]]** 
-* **[[Documento de Arquitetura]]**  
-* **[[Abordagem Metodológica]]**
-  * **[[Processo]]**  
+  
 ----
 **Engenharia de Requisitos** :white_check_mark: 
 
 * **[[Engenharia de Requisitos]]** 
-  * **[Backlog](https://github.com/DSW12018/fluge/issues)**
-  * **[[Protótipo]]**   
-  * **[[Brainstorm]]** 
-  * **[[Rich Picture]]** 
-  * **[[NFR]]**
   * **[[5W2H]]**
+  * **[Backlog](https://github.com/DSW12018/fluge/issues)**
+  * **[[Brainstorm]]** 
+  * **[[NFR]]**
+  * **[[Protótipo]]**   
+  * **[[Rich Picture]]** 
 ----
 **Gerenciamento de Projeto** :boom: 
-* **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
-<!--- * **[[Acompanhamento do Projeto]]** -->
-* **[Kanban de Desenvolvimento](https://app.zenhub.com/workspace/o/dsw12018/fluge/boards?repos=125247061)** 
+
+* **[[Abordagem Metodológica]]**
+  * **[[Processo]]**
 * **[[Atas de Reunião]]** 
-* **[[Plano de Gerenciamento de Configuração de Software]]** 
-* **[[Plano de Gerenciamento de Riscos]]** 
-<!-- * **[[Monitoramento e Controle dos Riscos]]** -->
-* **[[Plano de Gerenciamento de Custo]]**
-<!-- * **[[Plano de Gerenciamento de Escopo]]** -->
-<!-- * **[[Monitoramento e Controle do Escopo]]** -->
 * **[[Guia de Políticas e Contribuição]]** 
+* **[Kanban de Desenvolvimento](https://app.zenhub.com/workspace/o/dsw12018/fluge/boards?repos=125247061)** 
+* **[[Plano de Gerenciamento de Configuração de Software]]** 
+* **[[Plano de Gerenciamento de Custo]]**
+* **[[Plano de Gerenciamento de Riscos]]**
+* **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
+<!-- * **[[Acompanhamento do Projeto]]** --> 
+<!-- * **[[Monitoramento e Controle dos Riscos]]** -->
+<!-- * **[[Plano de Gerenciamento de Escopo]]** -->
+<!-- * **[[Monitoramento e Controle do Escopo]]** --> 
 -----  
 **Código** :woman_technologist:
 
