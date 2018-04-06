@@ -3,6 +3,8 @@
 | **Data** | **Versão** | **Descrição** | **Autor(es)** |
 | --- | --- | --- | --- |
 | 03/04/2018 | 1.0 | Introdução | Thiago Ribeiro |
+| 04/04/2018 | 2.0 | Posicionamento | Thiago Ribeiro |
+| 05/04/2018 | 3.0 | Descrição do usuário | Thiago Ribeiro |
 
 
 # Índice
@@ -76,16 +78,28 @@ Momondo em &lt;https://www.momondo.com.br&gt;. Acesso em: 03/04/2018
 
 | **Nome** | **Descrição** | **Responsabilidades** |
 | --- | --- | --- |
+| Cliente | Pessoa interessada em adquirir alguma passagem aérea| Utilizar os métodos de buscar oferecidos pelo Fluge para a viajem desejada|
 
   ### **3.2. Principais necessidades do usuário**
 
 | **Necessidade** | **Problema** | **Solução Proposta** | **Solução Atual** |
 | --- | --- | --- | --- |
+| O cliente tem a necessidade de encontrar uma passagem aérea desejada | A dificuldade de encontrar uma passagem aérea que atenda os requisitos do cliente de maneira prática| Um sistema web no qual auxilie o cliente em encontrar a partir de um sistema de busca uma passagem aérea que satisfaça os requisitos do cliente| O cliente pode fazer uma busca manual no qual percorre vários sites de linhas aéreas ou ultilizar um outro site que ofereçe serviços de busca de passagens aéreas |
 
   ### **3.3. Ambiente do usuário**
 
+<p align = "justify">
+A plataforma deve ser acessada a partir de um dispositivo conectado a internet, utilizando um navegador. A experiência do usuário deve ser semelhante em qualquer que seja o dispositivo, entretanto pode sofrer impacto pela velocidade da internet.
+ <p>
+
 ### **3.4. Alternativas e competição**
     
+  #### **3.4.1. Momondo**
+
+<p align = "justify"> A momondo é um metabuscador de viagem que encontra e compara ofertas de voos, hotéis, aluguel de carros e pacotes de viagem. È um serviço gratuito, ou seja, nunca é adicionado taxas de reserva ou é usado cookies para inflacionar os preços.</p>
+
+![](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/momondo.png)
+
 
 # **4. Envolvidos**
 
