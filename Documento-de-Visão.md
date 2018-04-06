@@ -5,6 +5,8 @@
 | 03/04/2018 | 1.0 | Introdução | Thiago Ribeiro |
 | 04/04/2018 | 2.0 | Posicionamento | Thiago Ribeiro |
 | 05/04/2018 | 3.0 | Descrição do usuário | Thiago Ribeiro |
+| 06/04/2018 | 4.0 | Envolvidos | Igor Gabriel, Thiago Ribeiro |
+| 06/04/2018 | 5.0 | Visão geral do produto | Thiago Ribeiro |
 
 
 # Índice
@@ -105,10 +107,24 @@ A plataforma deve ser acessada a partir de um dispositivo conectado a internet, 
 
 | **NOME** | **DESCRIÇÃO** | **PRINCIPAIS RESPONSABILIDADES** |
 | --- | --- | --- |
+| Gustavo Braz | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
+| Igor Gabriel | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
+| Indiara Duarte | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
+| Kairon Velozo | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
+| Thiago Ribeiro | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
+| Vinicius Rodrigues | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
+| Weyler Almeida | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
+| Profª. Milene Serrano | Orientadora e Avaliadora do Projeto e Produto. | Acompanhar, avaliar e orientar o desenvolvimento do projeto. |
 
 
 # **5. Visão geral do produto**
 
   ### **5.1. Perspectiva do produto**
 
+  <p align = "justify">O produto tem como objetivo proporcionar uma maneira simples e prática do usuário que busca por passagens aéreas, possibilitando uma forma mais confortável de busca-las e compra-las. O produto tem como objetivo também auxiliar o usuário a partir de um modelo de busca que o guie para as melhores ofertas.</p>
+
   ### **5.2. Recursos do produto**
+
+* <p align = "justify">Buscar Voos: Possibilita que o usuário busque voos apenas incluindo informações de origem e destino, data de partida e data de chegada.</p>
+* <p align = "justify">Exibir categorias de preço: Essa funcionalidade permite que o usuário veja as categorias de preço após a realização de busca para possuir mais opções de escolha avaliando os preços das passagens.</p>
+* <p align = "justify">Sugestões de Destinos: Este recurso possibilita que o usuário contemple diversos destinos sugeridos pela plataforma no qual o mesmo poderá especular ir em novos lugares que lhe agrade.</p>
