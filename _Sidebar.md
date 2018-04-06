@@ -12,9 +12,7 @@
 **Engenharia de Requisitos** :white_check_mark: 
 
 * **[[Engenharia de Requisitos]]** 
-  * **[[Epics]]**  
-  * **[[Features]]** 
-  * **[[Backlog]]**
+  * **[Backlog](https://github.com/DSW12018/fluge#boards?repos=125247061)**
   * **[[Protótipo]]**   
   * **[[Brainstorm]]** 
   * **[[Rich Picture]]** 
