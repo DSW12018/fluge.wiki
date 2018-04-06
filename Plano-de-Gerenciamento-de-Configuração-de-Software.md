@@ -14,11 +14,13 @@
 
 [2. Ferramentas](#2-ferramentas)
 
+[3. Referências Bibliográficas](#3-referências-bibliográficas)
+
 ---
 
 ## 1. Introdução
 
-<p align = "justify">O presente documento tem como objetivos definir as ferramentas que serão utilizadas durante o desenvolvimento do software servindo de suporte para o mesmo.</p>
+<p align = "justify">O presente documento tem como objetivo definir as ferramentas que serão utilizadas durante o desenvolvimento do software servindo de suporte para o mesmo.</p>
 
 ## 2. Ferramentas
 
