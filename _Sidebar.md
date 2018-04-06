@@ -12,7 +12,7 @@
 **Engenharia de Requisitos** :white_check_mark: 
 
 * **[[Engenharia de Requisitos]]** 
-  * **[Backlog](https://github.com/DSW12018/fluge#boards?repos=125247061)**
+  * **[Backlog](https://app.zenhub.com/workspace/o/dsw12018/fluge/boards)**
   * **[[Protótipo]]**   
   * **[[Brainstorm]]** 
   * **[[Rich Picture]]** 
