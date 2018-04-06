@@ -12,7 +12,7 @@
 **Engenharia de Requisitos** :white_check_mark: 
 
 * **[[Engenharia de Requisitos]]** 
-  * **[Backlog](https://app.zenhub.com/workspace/o/dsw12018/fluge/boards)**
+  * **[Backlog](https://github.com/DSW12018/fluge/issues)**
   * **[[Protótipo]]**   
   * **[[Brainstorm]]** 
   * **[[Rich Picture]]** 
@@ -22,6 +22,7 @@
 **Gerenciamento de Projeto** :boom: 
 * **[Trello Board](https://trello.com/b/9q2L8RvB/fl%C3%BCge)**
 <!--- * **[[Acompanhamento do Projeto]]** -->
+* **[Kanban de Desenvolvimento](https://app.zenhub.com/workspace/o/dsw12018/fluge/boards?repos=125247061)** 
 * **[[Atas de Reunião]]** 
 * **[[Plano de Gerenciamento de Configuração de Software]]** 
 * **[[Plano de Gerenciamento de Riscos]]** 
