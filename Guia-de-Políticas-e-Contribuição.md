@@ -35,7 +35,7 @@ Exemplo:
 
 <p align="justify">Haverá apenas um repositório com uma <i>branch</i> principal (<i>master</i>) e uma <i>branch</i> auxiliar de desenvolvimento (devel). Será necessária a criação de <i>branches</i> auxiliares para o desenvolvimento de cada história de usuário ou história técnica, essas serão ramificações da <i>devel</i>. Após o término da funcionalidade, os desenvolvedores responsáveis deverão mesclar o conteúdo da <i>branch</i> auxiliar na qual a funcionalidade foi desenvolvida com a <i>branch</i> auxiliar de desenvolvimento (<i>devel</i>). Essa tarefa deve ser realizada com o comando <i>merge</i>. A funcionalidade deverá ser integrada a <i>master</i> através do <i>pull request</i>, onde o qualidade do código será analisada.</p>
 
-As <i>branches</i> auxiliares deverão ser criadas a partir do padrão a seguir: <b>US<Número da <i>User story</i>>-<Descrição (em inglês)> ou TS<Número da <i>Technical story</i>>-<Descrição (em inglês)></b>. Onde US representa as histórias de usuário e TS histórias técnicas. 
+As <i>branches</i> auxiliares deverão ser criadas a partir do padrão a seguir: <b>US<Número da <i>User story</i>>-<Descrição> ou TS<Número da <i>Technical story</i>>-<Descrição></b>. Onde US representa as histórias de usuário e TS histórias técnicas. 
 
 Exemplos: 
 * “<b>US01-<i>Login</i></b>”
