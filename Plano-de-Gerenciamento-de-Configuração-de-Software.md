@@ -56,3 +56,14 @@ O PostgreSQL é um poderoso sistema de banco de dados objeto-relacional de códi
 
 ### 2.8 CircleCI
 O CircleCI atua como uma plataforma para integração contínua. A integração contínua é uma prática que incentiva os desenvolvedores a integrar seu código em uma ramificação mestre de um repositório compartilhado com antecedência e frequência.
+
+## 3. Referências bibliográficas
+
+* Rails. Dispoível em: <http://guides.rubyonrails.org/getting_started.html>
+* Docker. Dispoível em: <https://opensource.com/resources/what-docker>
+* Docker-Compose. Dispoível em: <https://docs.docker.com/compose/overview/>
+* Git. Dispoível em: <https://git-scm.com>
+* GitHub. Dispoível em: <https://guides.github.com/activities/hello-world/>
+* Heroku. Dispoível em: <https://www.heroku.com/what>
+* PostgreSQL. Dispoível em: <https://www.postgresql.org/about/>
+* CircleCI. Dispoível em: <https://circleci.com/docs/2.0/about-circleci/>
