@@ -9,8 +9,8 @@ Foi adotado o padrão da UML para ser desenvolvido todos os diagramas de sequên
 
 ## Diagramas de Sequência
 ### Versão 1.0
-![Diagrama de Sequência 1.0](https://i.imgur.com/8coDuSO.jpg)  
-[ampliar](https://i.imgur.com/8coDuSO.jpg)  
+![Diagrama de Sequência 1.0](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/sequence-diagram.jpg)
+[ampliar](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/sequence-diagram.jpg)
 
 * **Autor(a)** - Vinicius Rodrigues
 * **Data** - 30/03/2018
