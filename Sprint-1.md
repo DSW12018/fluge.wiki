@@ -30,14 +30,23 @@ Melhorar a documentação do projeto.
 ## 4. Sprint Backlog
 
 #### **Histórias de Usuário**
+* [US01 - Cadastrar cliente com email](https://github.com/DSW12018/fluge/issues/6)
+* [US02 - Manter Aeronave](https://github.com/DSW12018/fluge/issues/7)
+* [US03 - Manter Aeroportos](https://github.com/DSW12018/fluge/issues/8)
+* [US04 - Manter Companhias Aéreas](https://github.com/DSW12018/fluge/issues/9)
+* [US05 - Manter Voos](https://github.com/DSW12018/fluge/issues/10)
+* [US09 - Manter Passageiros](https://github.com/DSW12018/fluge/issues/14)
 
 #### **Histórias Técnicas**
+* [TS02 - Configuração do GraphQL](https://github.com/DSW12018/fluge/issues/3)
+* [TS03 - Gerar Planilha de Dados](https://github.com/DSW12018/fluge/issues/4)
+* [TS04 - Preparar Suíte de Testes](https://github.com/DSW12018/fluge/issues/17)
 
 ## 5. **Pontuação da Sprint**
    * Pontos de dívida técnica: 0 pontos
    * Pontos adicionados: 0 pontos
-   * Pontos planejados: 30 pontos
-   * Pontuação total: 30 pontos
+   * Pontos planejados: 32 pontos
+   * Pontuação total: 32 pontos
 
 ## 6. Pareamento
 [![image_description](image_url)](#)
