@@ -12,7 +12,7 @@
 ***
 ## 1. Objetivo
 
-Melhorar a documentação do projeto.
+Evoluir a documentação do projeto e iniciar desenvolvimento da API.
 
 ## 2. Duração
 | Início da Sprint | Fim da Sprint | Duração da Sprint |
@@ -49,7 +49,7 @@ Melhorar a documentação do projeto.
    * Pontuação total: 32 pontos
 
 ## 6. Pareamento
-[![image_description](image_url)](#)
+[![Quadro de Conhecimento Sprint 1](images/sprints/pairing_board_1.png)](#)
 
 ## 7. Quadro de Conhecimento
 [![Quadro de Conhecimento Sprint 1](images/sprints/knowledge_board_1.png)](#)
