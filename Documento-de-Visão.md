@@ -107,6 +107,7 @@ A plataforma deve ser acessada a partir de um dispositivo conectado a internet, 
 
 | **NOME** | **DESCRIÇÃO** | **PRINCIPAIS RESPONSABILIDADES** |
 | --- | --- | --- |
+| Breno Mariz | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
 | Gustavo Braz | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
 | Igor Gabriel | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
 | Indiara Duarte | Membro da equipe de desenvolvimento. | Executar o projeto, além de desenvolver e manter a documentação e o software. |
