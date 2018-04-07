@@ -43,12 +43,6 @@
 * **[[Análise Estática - Código]]**  
 
 -----
-## Iterações
-
-* **[[Iteração 1]]**
-* **[[Iteração 2]]**
-
------
 ## Sprints
 
 * **[[Sprint 1]]**
