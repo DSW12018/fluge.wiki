@@ -24,7 +24,7 @@ Melhorar a documentação do projeto.
 | Papel         | Responsável(is) |
 |---------------|-----------------|
 | Scrum Master  | Kairon Velozo   |
-| Product Owner | ....            |
+| Product Owner | Gustavo Vieira  |
 | Scrum Team    | Equipe          |
 
 ## 4. Sprint Backlog
