@@ -43,10 +43,12 @@ Evoluir a documentação do projeto e iniciar desenvolvimento da API.
 * [TS04 - Preparar Suíte de Testes](https://github.com/DSW12018/fluge/issues/17)
 
 ## 5. **Pontuação da Sprint**
-   * Pontos de dívida técnica: 0 pontos
-   * Pontos adicionados: 0 pontos
-   * Pontos planejados: 32 pontos
-   * Pontuação total: 32 pontos
+| Parâmetro         | Pontuação       |
+|-------------------|-----------------|
+| Dívidas técnicas  | 0               |
+| Adicionados       | 0               |
+| Planejados        | 32              |
+| Total             | 32              |
 
 ## 6. Pareamento
 [![Quadro de Conhecimento Sprint 1](images/sprints/pairing_board_1.png)](#)
