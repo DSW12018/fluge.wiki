@@ -17,7 +17,7 @@ Evoluir a documentação do projeto e iniciar desenvolvimento da API.
 ## 2. Duração
 | Início da Sprint | Fim da Sprint | Duração da Sprint |
 |------------------|---------------|-------------------|
-| 07/04/2018       | 08/04/2018    | 1 semana          |
+| 07/04/2018       | 14/04/2018    | 1 semana          |
 
 ## 3. Papéis
 
