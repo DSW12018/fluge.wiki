@@ -30,12 +30,11 @@ Avançar no desenvolvimento da API e começar a configurar ambiente do Front-End
 ## 4. Sprint Backlog
 
 #### **Histórias de Usuário**
-* [US01 - Cadastrar cliente com email](https://github.com/DSW12018/fluge/issues/6)
-* [US02 - Manter Aeronave](https://github.com/DSW12018/fluge/issues/7)
-* [US03 - Manter Aeroportos](https://github.com/DSW12018/fluge/issues/8)
-* [US04 - Manter Companhias Aéreas](https://github.com/DSW12018/fluge/issues/9)
-* [US05 - Manter Voos](https://github.com/DSW12018/fluge/issues/10)
-* [US09 - Manter Passageiros](https://github.com/DSW12018/fluge/issues/14)
+* [US11 - Manter Endereço de Cliente](https://github.com/DSW12018/fluge/issues/27)
+* [US12 - Manter Unidades Federativas](https://github.com/DSW12018/fluge/issues/26)
+* [US13 - Autenticar Usuário](https://github.com/DSW12018/fluge/issues/25)
+
+
 
 #### **Histórias Técnicas**
 * [TS05 - Preparar Repositório FrontEnd](https://github.com/DSW12018/fluge/issues/24)
