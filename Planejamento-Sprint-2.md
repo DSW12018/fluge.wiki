@@ -55,4 +55,4 @@ Avançar no desenvolvimento da API e começar a configurar ambiente do Front-End
 [![Quadro de Conhecimento Sprint 1](images/sprints/pairing_board_1.png)](#)
 
 ## 7. Quadro de Conhecimento
-[![Quadro de Conhecimento Sprint 1](images/sprints/knowledge_board_1.png)](#)
+[![Quadro de Conhecimento Sprint 1](https://i.imgur.com/28SIE1h.png)](#)
