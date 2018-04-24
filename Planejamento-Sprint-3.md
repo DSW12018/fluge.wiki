@@ -1,0 +1,50 @@
+
+## Sumário
+1. [Objetivo](#1-Objetivo)
+2. [Duração](#2-Duração)
+3. [Papéis](#3-Papéis)
+4. [Sprint Backlog](#4-Sprint-Backlog)
+5. [Pontuação da Sprint](#5-Pontuação-da-Sprint)
+6. [Pareamento](#6-Pareamento)
+7. [Quadro de Conhecimento](#7-Quadro-de-Conhecimento)
+
+
+***
+## 1. Objetivo
+
+Evoluir a documentação do projeto e iniciar desenvolvimento da API.
+
+## 2. Duração
+| Início da Sprint | Fim da Sprint | Duração da Sprint |
+|------------------|---------------|-------------------|
+| 23/04/2018       | 30/04/2018    | 7 dias            |
+
+## 3. Papéis
+
+| Papel         | Responsável(is) |
+|---------------|-----------------|
+| Scrum Master  | Igor Gabriel   |
+| Product Owner |   |
+| Scrum Team    | Equipe          |
+
+## 4. Sprint Backlog
+
+#### **Histórias de Usuário**
+* [](https://github.com/DSW12018/fluge/issues/)
+
+#### **Histórias Técnicas**
+* [](https://github.com/DSW12018/fluge/issues/)
+
+## 5. **Pontuação da Sprint**
+| Parâmetro         | Pontuação       |
+|-------------------|-----------------|
+| Dívidas técnicas  | 0               |
+| Adicionados       | 0               |
+| Planejados        | 0               |
+| Total             | 0               |
+
+## 6. Pareamento
+[![Quadro de Conhecimento Sprint 3](images/sprints/pairing_board_3.png)](#)
+
+## 7. Quadro de Conhecimento
+[![Quadro de Conhecimento Sprint 3](images/sprints/knowledge_board_3.png)](#)
