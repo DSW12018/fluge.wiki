@@ -24,7 +24,7 @@ Evoluir a documentação do projeto e iniciar desenvolvimento da API.
 | Papel         | Responsável(is) |
 |---------------|-----------------|
 | Scrum Master  | Igor Gabriel   |
-| Product Owner |   |
+| Product Owner | Kairon Velozo  |
 | Scrum Team    | Equipe          |
 
 ## 4. Sprint Backlog
