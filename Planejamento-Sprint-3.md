@@ -30,18 +30,23 @@ Evoluir a documentação do projeto e iniciar desenvolvimento da API.
 ## 4. Sprint Backlog
 
 #### **Histórias de Usuário**
-* [](https://github.com/DSW12018/fluge/issues/)
+* [US11 - Manter Endereço de Cliente](https://github.com/DSW12018/fluge/issues/27)
 
 #### **Histórias Técnicas**
-* [](https://github.com/DSW12018/fluge/issues/)
+* [TS10 - Apresentação Padrão de projeto](https://github.com/DSW12018/fluge/issues/32)
+
+#### **Dívidas Técnicas**
+* [US09 - Manter Passageiros](https://github.com/DSW12018/fluge/issues/14)
+* [US12 - Manter Unidades Federativas](https://github.com/DSW12018/fluge/issues/26)
+* [US13 - Autenticar Usuário](https://github.com/DSW12018/fluge/issues/25)
 
 ## 5. **Pontuação da Sprint**
 | Parâmetro         | Pontuação       |
 |-------------------|-----------------|
-| Dívidas técnicas  | 0               |
+| Dívidas técnicas  | 9               |
 | Adicionados       | 0               |
-| Planejados        | 0               |
-| Total             | 0               |
+| Planejados        | 5              |
+| Total             | 14              |
 
 ## 6. Pareamento
 [![Quadro de Conhecimento Sprint 3](images/sprints/pairing_board_3.png)](#)
