@@ -2,13 +2,21 @@
 |:--:|:----:|:-------:|:---:|
 |06/05|1.0|Adicionando alguns léxicos|Weyler Almeida|
 
+## A
+#### Aeroporto
+| **Tipo** | Objeto |
+| ------------- | ------------- |
+| **Noção** | Local de partida/chegada dos voos |
+| **Impacto** | Podem ser realizadas buscas de voos de acordo com aeroportos |
+| **Sinônimos** | |
+
 ## B
-#### Busca de passagens
+#### Buscar Voos
 | **Tipo** | Verbo |
 | ------------- | ------------- |
 | **Noção** | [Cliente](#cliente) possui a habilidade de filtrar a busca por [passagens aéreas](#passagem-aérea) |
 | **Impacto** | Facilita a compra de [passagens aéreas](#passagem-aérea) |
-| **Sinônimos** | Busca de voos |
+| **Sinônimos** | Buscar passagens |
 
 ## C
 #### Cliente
@@ -23,7 +31,7 @@
 | ------------- | ------------- |
 | **Noção** | Organização responsável pelos [voos](#passagem-aérea) |
 | **Impacto** | Provê informações relacionadas ao [voo](#passagem-aérea), como horários, datas e locais de partida e chegada, valor, etc. |
-| **Sinônimos** |  |
+| **Sinônimos** | Linha Aérea |
 
 ## P
 #### Passagem Aérea
