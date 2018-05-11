@@ -4,10 +4,21 @@ Padrões de projeto relacionados a Engenharia de Software são boas soluções q
 
 Este documento trata os padrões GoF que a equipe conseguiu identificar e foram implementados. Cada um está listado e possui sua especificação a seguir.
 
-### Composite
 
-### Decorator
+## Composite
+A intenção do Padrão de projeto Composite é compor objetos em estruturas de árvore para representar hierarquia partes-todo, deste modo, permite aos clientes tratarem de maneira uniforme objetos individuais e composições de objetos.
 
-### Observer
+#### Onde foi implementado
 
-### Builder
+
+## Decorator
+A intenção do Padrão de projeto Decorator é agregar, dinamicamente, responsabilidades adicionais a objetos, ou seja, fornecer uma alternativa flexível ao uso de subclasses para extensão de funcionalidades.
+
+#### Onde foi implementado
+A utilização no projeto ocorreu através dos filtros de voos, onde foi necessário criar algumas condições para verificar o período do voo, ou seja, no nosso contexto era necessário mostrar, somente o(s) período(s) - manhã, tarde, noite - que o viajante, que está procurando voos, filtrou para busca.
+
+## Observer
+A intenção do Padrão de projeto Observer é definir uma dependência um para muitos entre objetos, de maneira que quando um objeto muda de estado todos os seus dependentes são notificados e atualizados automaticamente.
+
+#### Onde foi implementado
+Para a implementação do Filtro de voos, em que o viajante pode filtrar os voos de acordo com um determinado período do dia (manhã, tarde e noite), foi utilizado o padrão Observer, em que ao selecionar o check-box com a opção dos períodos a lista com os voos são atualizadas para que fique visíveis os voos disponíveis para aquele determinado período.
