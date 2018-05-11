@@ -54,6 +54,9 @@
 * **Sprint 3**
   * [Planejamento](https://github.com/DSW12018/fluge/wiki/Planejamento-Sprint-3)
   * [Resultados](https://github.com/DSW12018/fluge/wiki/Resultados-Sprint-3)
+* **Sprint 4**
+  * [Planejamento](https://github.com/DSW12018/fluge/wiki/Planejamento-Sprint-4)
+  * [Resultados](https://github.com/DSW12018/fluge/wiki/Resultados-Sprint-4)
 ----
 ## Padrões de Projeto
 
