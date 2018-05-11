@@ -41,7 +41,6 @@
 **Código** :woman_technologist:
 
 * **[[Guia de Estilo]]**  
-* **[[Análise Estática - Código]]**  
 
 -----
 ## Sprints
@@ -60,7 +59,3 @@
 
 * **[[GOFs]]**
 * **[[GRASPs]]**
-
-## Estilo Arquitetural
-
-* **[[Estilo e Padrão Arquitetural]]**
