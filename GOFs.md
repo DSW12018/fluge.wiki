@@ -9,7 +9,7 @@ Este documento trata os padrões GoF que a equipe conseguiu identificar e foram 
 A intenção do Padrão de projeto Composite é compor objetos em estruturas de árvore para representar hierarquia partes-todo, deste modo, permite aos clientes tratarem de maneira uniforme objetos individuais e composições de objetos.
 
 #### Onde foi implementado
-
+O composite foi amplamente utilizado na interface de usuário.[...]
 
 ## Decorator
 A intenção do Padrão de projeto Decorator é agregar, dinamicamente, responsabilidades adicionais a objetos, ou seja, fornecer uma alternativa flexível ao uso de subclasses para extensão de funcionalidades.
