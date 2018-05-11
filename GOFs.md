@@ -21,6 +21,10 @@ A intenção do Padrão de projeto Decorator é agregar, dinamicamente, responsa
 #### Onde foi implementado
 A utilização no projeto ocorreu através dos filtros de voos, onde foi necessário criar algumas condições para verificar o período do voo, ou seja, no nosso contexto era necessário mostrar, somente o(s) período(s) - manhã, tarde, noite - que o viajante, que está procurando voos, filtrou para busca.
 
+## Facade 
+
+### Onde foi implementado
+
 ## Observer
 A intenção do Padrão de projeto Observer é definir uma dependência um para muitos entre objetos, de maneira que quando um objeto muda de estado todos os seus dependentes são notificados e atualizados automaticamente.
 
