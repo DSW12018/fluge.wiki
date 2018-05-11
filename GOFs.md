@@ -4,6 +4,10 @@ Padrões de projeto relacionados a Engenharia de Software são boas soluções q
 
 Este documento trata os padrões GoF que a equipe conseguiu identificar e foram implementados. Cada um está listado e possui sua especificação a seguir.
 
+## Builder
+
+### Onde foi implementado
+
 
 ## Composite
 A intenção do Padrão de projeto Composite é compor objetos em estruturas de árvore para representar hierarquia partes-todo, deste modo, permite aos clientes tratarem de maneira uniforme objetos individuais e composições de objetos.
