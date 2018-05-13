@@ -8,5 +8,6 @@ O Diagrama de pacotes, descreve os pacotes ou pedaços do sistema divididos em a
 
 Versão 1.0
 
-![Diagrama de Pacotes 1.0](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/Diagram_Package.png)
-[ampliar](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/Diagram_Package.png)
+![Diagrama de Pacotes 1.0](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/diagram-package.png)
+
+[ampliar](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/diagram-package.png)
