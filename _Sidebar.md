@@ -8,6 +8,7 @@
 * **[[Diagrama de Sequência]]**
 * **[[Documento de Arquitetura]]** 
 * **[[Documento de Visão]]** 
+* **[[Diagrama de Pacotes]]**
   
 ----
 **Engenharia de Requisitos** :white_check_mark: 
