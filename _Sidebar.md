@@ -61,4 +61,5 @@
 ----
 ## Padrões de Projeto
 
+* **[[GRASPs]]**
 * **[[GOFs]]**
