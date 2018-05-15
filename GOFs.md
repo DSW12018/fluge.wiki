@@ -17,6 +17,7 @@ O padrão não foi implementado em sua forma purista pois não foi criada uma cl
 O diagrama abaixo apresenta a solução implementada. A classe FlightBooking é detalhada no [[Diagrama de Classes]] da aplicação.
 
 
+![](https://raw.githubusercontent.com/wiki/DSW12018/fluge/images/builder.png)
 
 ## Composite
 A intenção do Padrão de projeto Composite é compor objetos em estruturas de árvore para representar hierarquia partes-todo, deste modo, permite aos clientes tratarem de maneira uniforme objetos individuais e composições de objetos.
