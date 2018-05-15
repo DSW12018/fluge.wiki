@@ -12,7 +12,7 @@
 ***
 ## 1. Objetivo
 
-Evoluir a documentação do projeto e iniciar desenvolvimento da API.
+Resolução das dividas técnicas da Sprint anterior.
 
 ## 2. Duração
 | Início da Sprint | Fim da Sprint | Duração da Sprint |
