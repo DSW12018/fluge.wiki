@@ -29,4 +29,4 @@ A sprint foi focada em realizar a dividas técnicas da sprint anterior. Tendo em
 
 ### 6. Comentários
 
-Nessa sprint a equipe buscou resolucionar as funcionalidades priorizadas e em estuadar e preparar a apresentação dos Design Pattern: Visitor e Mediator.
+Nessa sprint a equipe buscou resolucionar as funcionalidades priorizadas e em estudar e preparar a apresentação dos Design Pattern: Visitor e Mediator.
