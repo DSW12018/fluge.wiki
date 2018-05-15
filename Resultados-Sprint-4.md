@@ -6,7 +6,11 @@
 
 | Histórias |  Status |
 | ------- |  :----: |
-|[__[USXX]__ TÍTULO](URL)|:white_check_mark:|
+|[__[US15]__ Mostrar Busca de Voos](https://github.com/DSW12018/fluge/issues/40)|:white_check_mark:|
+|[__[US14]__ Gerar Compra](https://github.com/DSW12018/fluge/issues/38)|:white_check_mark:|
+|[__[TS06]__ Algoritmo de Precificação](https://github.com/DSW12018/fluge/issues/38)|:white_check_mark:|
+|[__[US06]__ Buscar Voos](https://github.com/DSW12018/fluge/issues/12)|:white_check_mark:|
+|[__[US07]__ Filtrar Voos](https://github.com/DSW12018/fluge/issues/11)|:white_check_mark:|
 ### 3. Burndown Chart
 
 ***gráfico**
