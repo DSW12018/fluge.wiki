@@ -27,4 +27,4 @@ Criação de classes auxiliares, que façam o contato entre duas outras classes.
 O padrão de indireção auxilia o baixo acoplamento entre dois elementos, atribuindo a um objeto intermediário a responsabilidade de ser o mediador entre eles. Um exemplo clássico de indireção é a introdução do componente controlador para mediação entre dados (camada model) e sua representação (camada view) no padrão MVC, que é o utilizado pelo Ruby.
 
 ### Controlador
-Assim como dito no tópico de Indireção a camada view que implementa as classes views age como uma controladora e estas implementam o padrão controlador.No Ruby, a camada _controller_ age como uma controladora e estas implementam o padrão controlador
+Assim como dito no tópico de [Indireção](https://github.com/DSW12018/fluge/wiki/GRASPs#indire%C3%A7%C3%A3o) a camada controller, mo Ruby, já implementa o padrão controlador.
