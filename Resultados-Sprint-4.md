@@ -13,10 +13,11 @@
 |[__[US07]__ Filtrar Voos](https://github.com/DSW12018/fluge/issues/11)|:white_check_mark:|
 ### 3. Burndown Chart
 
-***gráfico**
+[![Burndown Sprint 4](images/sprints/Burndown_Sprint4.png)](#)
 
 ### 4. Velocity
-**gráfico**
+
+[![Velocity Sprint 4](images/sprints/Velocity_Sprint4.png)](#)
 
 ### 5. Retrospectiva da Sprint
 

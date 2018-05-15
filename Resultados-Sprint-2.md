@@ -18,10 +18,11 @@ A sprint foi focada em realizar a preparação inicial da aplicação para que a
 |[__[TS04]__ Configurar Integração Contínua ](https://github.com/DSW12018/fluge/pull/23)|:white_check_mark:|
 ### 3. Burndown Chart
 
-***gráfico**
+[![Burndown Sprint 2](images/sprints/Burndown_Sprint2.png)](#)
 
 ### 4. Velocity
-**gráfico**
+
+[![Velocity Sprint 2](images/sprints/Velocity_Sprint2.png)](#)
 
 ### 5. Retrospectiva da Sprint
 
