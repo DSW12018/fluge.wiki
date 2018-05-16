@@ -27,9 +27,6 @@
 |      | Atividades feitas em última hora                                |
 |      | Equipe dispersa                                |
 
-### 6. Quadro de Conhecimento
-**quadro**
-
-### 7. Comentários
+### 6. Comentários
 
 Percebeu-se que a equipe não se empenhou tanto em aprender as tecnologias escolhidas e por isso teve dificuldade na realização na aplicação dos padrões de desenho de software nas funcionalidades.
